@@ -92,6 +92,10 @@
     #jdk21
     jdk25
     maven
+
+    asm-simulator
+    hades
+    mars-mips
   ];
 
   programs.direnv.enable = true;
