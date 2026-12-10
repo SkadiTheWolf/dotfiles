@@ -1,4 +1,10 @@
-{pkgs, ...}: {
+{
+  pkgs,
+  asm-simulator,
+  hades,
+  mars-mips,
+  ...
+}: {
   home.packages = with pkgs; [
     kitty
     git
