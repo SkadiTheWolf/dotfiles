@@ -107,7 +107,7 @@
     bat
     inputs.unstable.legacyPackages.x86_64-linux.nix-sweep
     fastfetch
-    zotero
+
     pavucontrol
     tree
     btop
