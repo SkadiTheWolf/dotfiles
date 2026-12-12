@@ -1,11 +1,9 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   programs.rofi = {
     enable = true;
     theme = ./rofi/theme.rasi;
 
-    extraConfig = {
+    settings = {
       modi = "drun,run,window";
       show-icons = true;
       icon-theme = "Papirus";
