@@ -36,6 +36,7 @@
     };
 
     initContent = ''
+      export EDITOR=nvim
       source ~/.p10k.zsh
       source ~/.config/dotfiles/modules/home/powerlevel10k/powerlevel10k.zsh-theme
       source ~/.dotfiles/scripts/commands.sh
