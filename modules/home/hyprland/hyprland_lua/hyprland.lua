@@ -77,6 +77,7 @@ hl.env("HYPRCURSOR_THEME", "Nordzy-hyprcursors")
 hl.env("QT_QPA_PLATFORMTHEME", "kde")
 hl.env("QT_QPA_PLATFORM", "wayland")
 hl.env("XDG_MENU_PREFIX", "plasma-")
+hl.env("WLR_NO_HARDWARE_CURSORS", "1")
 
 
 -----------------------
@@ -150,6 +151,11 @@ hl.config({
     animations = {
         enabled = true,
     },
+
+    cursor = {
+      no_hardware_cursors = 1,
+  },
+
 })
 
 -- Default curves and animations, see https://wiki.hypr.land/configuring/core/animations/
