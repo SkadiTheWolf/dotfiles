@@ -97,7 +97,6 @@
     v4l-utils
     guvcview
     spotify
-    tidal-hifi
     gparted
     hyprpolkitagent
     hyprcursor
