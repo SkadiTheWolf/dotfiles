@@ -117,5 +117,11 @@
     kdePackages.okular
   ];
 
+  packageOverrides = super: rec {
+    librewolf = super.librewolf.override {
+      enableWideVine = true;
+    };
+  };
+
   system.stateVersion = "26.11";
 }
