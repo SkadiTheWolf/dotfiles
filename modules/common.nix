@@ -97,6 +97,7 @@
     v4l-utils
     guvcview
     spotify
+    qobuz-player
     gparted
     hyprpolkitagent
     hyprcursor
