@@ -10,6 +10,8 @@
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
     nixvim.url = "github:nix-community/nixvim/nixos-26.11";
+
+    pano-scrobbler.url = "github:kawaiiDango/pano-scrobbler-flake";
   };
 
   outputs = inputs @ {

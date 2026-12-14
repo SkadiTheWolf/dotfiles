@@ -97,6 +97,7 @@
     v4l-utils
     guvcview
     spotify
+    inputs.pano-scrobbler.packages.x86_64-linux.default
     gparted
     hyprpolkitagent
     hyprcursor
