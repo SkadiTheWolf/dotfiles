@@ -17,20 +17,20 @@
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
     output   = "HDMI-A-1",
-    mode     = "1680x1050",
+    mode     = "1920x1080",
     position = "0x0",
     scale    = "1",
 })
 hl.monitor({
     output  = "DP-1",
-    mode    = "1680x1050",
-    position= "1680x0",
+    mode    = "1920x1080",
+    position= "1920x0",
     scale   = "1",
 })
 hl.monitor({
     output = "DVI-D-10",
     mode  = "1920x1080",
-    position = "3360x0",
+    position = "3840x0",
     scale = "1",
 })
 

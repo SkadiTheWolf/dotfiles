@@ -18,6 +18,7 @@
     ../../../modules/home/nvim.nix
     ../../../modules/home/yazi/yazi.nix
     ../../../modules/home/atuin.nix
+    ../../../modules/home/tidal.nix
   ];
 
   home.username = "skadi";
