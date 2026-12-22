@@ -66,7 +66,7 @@
 
     anki
 
-    sasm
+    inputs.sasm.packages.x86_64-linux.default
     nasm
     ld
 

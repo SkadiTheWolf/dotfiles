@@ -12,6 +12,8 @@
     nixvim.url = "github:nix-community/nixvim/nixos-26.11";
 
     pano-scrobbler.url = "github:kawaiiDango/pano-scrobbler-flake";
+
+    sasm.url = "github:Dman95/SASM";
   };
 
   outputs = inputs @ {
