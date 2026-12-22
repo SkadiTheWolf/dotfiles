@@ -115,6 +115,7 @@
     librewolf
     kdePackages.ark
     kdePackages.okular
+    wlopm
   ];
 
   system.stateVersion = "26.11";
