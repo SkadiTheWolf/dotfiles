@@ -66,7 +66,9 @@
 
     anki
 
+    sasm
     nasm
+    ld
 
     rustup
 
