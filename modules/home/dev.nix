@@ -1,5 +1,6 @@
 {
   pkgs,
+  inputs,
   asm-simulator,
   hades,
   mars-mips,
