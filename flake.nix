@@ -48,14 +48,10 @@
       jdk8 = pkgs.jdk8;
     };
 
-    knuddels = pkgs.callPackage ./pkgs/knuddels.nix {
-      jdk25 = pkgs.jdk25;
-    };
-
     mkHost = hostName:
       nixpkgs.lib.nixosSystem {
         inherit system;
-        specialArgs = {inherit inputs hostName mars-mips hades asm-simulator knuddels unstable;};
+        specialArgs = {inherit inputs hostName mars-mips hades asm-simulator unstable;};
 
         modules = [
           ./hosts/${hostName}/nixos/configuration.nix
@@ -65,7 +61,7 @@
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
-            home-manager.extraSpecialArgs = {inherit inputs hostName mars-mips hades asm-simulator knuddels unstable;};
+            home-manager.extraSpecialArgs = {inherit inputs hostName mars-mips hades asm-simulator unstable;};
 
             home-manager.users.skadi = import ./hosts/${hostName}/home-manager/home.nix;
           }
