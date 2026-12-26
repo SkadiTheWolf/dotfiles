@@ -2,6 +2,7 @@
   config,
   pkgs,
   inputs,
+  knuddels,
   ...
 }: {
   boot.loader.systemd-boot.enable = true;
@@ -116,6 +117,7 @@
     kdePackages.ark
     kdePackages.okular
     wlopm
+    knuddels
   ];
 
   system.stateVersion = "26.11";
