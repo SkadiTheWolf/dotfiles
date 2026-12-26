@@ -19,7 +19,7 @@ stdenvNoCC.mkDerivation {
         cp $src $out/share/knuddels/kjupdate.jar
 
         mkdir -p $out/bin
-        makeWrapper ${jdk21}/bin/java $out/bin/knuddels \
+        makeWrapper ${jdk25}/bin/java $out/bin/knuddels \
           --add-flags "-jar $out/share/knuddels/kjupdate.jar"
 
         mkdir -p $out/share/applications
