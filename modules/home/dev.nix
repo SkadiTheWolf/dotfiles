@@ -104,6 +104,7 @@
     asm-simulator
     hades
     mars-mips
+    claude-desktop-nix
   ];
 
   programs.direnv.enable = true;

@@ -14,6 +14,9 @@
     pano-scrobbler.url = "github:kawaiiDango/pano-scrobbler-flake";
 
     sasm.url = "github:Dman95/SASM";
+
+    claude-desktop-nix.url = "github:tomsch/claude-desktop-nix"
+
   };
 
   outputs = inputs @ {
