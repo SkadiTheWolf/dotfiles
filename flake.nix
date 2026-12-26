@@ -59,12 +59,6 @@
         modules = [
           ./hosts/${hostName}/nixos/configuration.nix
 
-          {
-            environment.systemPackages = [
-              claude-desktop-nix.packages.x86_64-linux.default
-            ];
-          }
-
           home-manager.nixosModules.home-manager
 
           {
