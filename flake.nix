@@ -15,8 +15,7 @@
 
     sasm.url = "github:Dman95/SASM";
 
-    claude-desktop-nix.url = "github:tomsch/claude-desktop-nix"
-
+    claude-desktop-nix.url = "github:tomsch/claude-desktop-nix";
   };
 
   outputs = inputs @ {
