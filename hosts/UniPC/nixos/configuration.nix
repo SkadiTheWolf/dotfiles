@@ -38,6 +38,8 @@
 
   programs.zsh.enable = true;
 
+  programs.nix-ld.enable = true;
+
   users.users.skadi.shell = pkgs.zsh;
 
   environment.systemPackages = with pkgs; [
