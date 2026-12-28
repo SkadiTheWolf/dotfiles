@@ -116,7 +116,7 @@
     kdePackages.ark
     kdePackages.okular
     wlopm
-    libgl
+    libGL
   ];
 
   system.stateVersion = "26.11";
