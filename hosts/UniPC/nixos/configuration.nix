@@ -32,6 +32,8 @@
     variant = "";
   };
 
+  hardware.graphics.enable = true;
+
   console.keyMap = "us";
 
   programs.thunderbird.enable = true;

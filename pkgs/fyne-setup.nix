@@ -1,6 +1,8 @@
 {
   stdenv,
   fetchzip,
+  libGL,
+  autoPatchelfHook,
 }:
 stdenv.mkDerivation {
   pname = "fyne-setup";
@@ -11,6 +13,9 @@ stdenv.mkDerivation {
     sha256 = "sha256-fIHoiLXqbaH95BKQf3nty5xyvhwCcth+XelwoOl5RMc=";
     stripRoot = false;
   };
+
+  nativeBuildInputs = [autoPatchelfHook];
+  buildInputs = [libGL stdenv.cc.cc.lib];
 
   makeFlags = [
     "DESTDIR=$(out)"
