@@ -54,6 +54,7 @@
     go
     gopls
     gotools
+    fyne
 
     python3
     pyright
