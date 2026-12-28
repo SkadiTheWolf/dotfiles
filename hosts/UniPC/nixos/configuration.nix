@@ -34,6 +34,9 @@
 
   hardware.graphics.enable = true;
 
+  services.xserver.videoDrivers = ["nvidia"];
+  hardware.nvidia.open = false;
+
   console.keyMap = "us";
 
   programs.thunderbird.enable = true;
