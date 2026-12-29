@@ -35,6 +35,7 @@
   hardware.graphics.enable = true;
 
   services.xserver.videoDrivers = ["nvidia"];
+  hardware.nvidia.branch = ["legacy_580"];
   hardware.nvidia.open = false;
 
   console.keyMap = "us";
